@@ -1,0 +1,5 @@
+<config>
+    <name>Crypta</name>
+    <algorithm>AES</algorithm>
+    <debug>true</debug>
+</config>

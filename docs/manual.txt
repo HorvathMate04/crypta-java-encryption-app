@@ -1,0 +1,80 @@
+Program használata 
+#########################################################################
+1. ALKALMAZÁS CÉLJA
+
+A CRYPTA egy konzolos titkosító alkalmazás, amely lehetővő teszi fájlok
+AES vagy RSA algoritmussal történő titkosítását és visszafejtését. 
+
+A program három fő mappát használ:
+    - pool/... titkosítatlan fájlok
+    - encrypted/... titkosított fájlok
+    - keys/... titkosítási kulcsok
+#########################################################################
+2. FŐMENÜ 
+
+A program indítása után egy menürendszer jelenik meg:
+    - Titkosítás
+    - Visszafejtés
+    - Fájlok
+    -Dokumentáció (ez a fájl)
+    - Parancssor (CLI)
+    - Kilépés
+#########################################################################
+3. TITKOSÍTÁS 
+
+A titkosítás menüpontban kiválasztható:
+    - AES titkosítás (szimmetrikus)
+    - RSA titkosítás (aszimmetrikus)
+
+Használat:
+    1. Válassz egy fájlt a pool mappából
+    2. A program elmenti a titkosított fájlt az encrypted mappába
+
+Megjegyzés:
+    - AES esetén ugyanaz a kulcs kerül használatra
+    - RSA esetén kulcspár (public/private) használatos
+#########################################################################
+4. VISSZAFEJTÉS 
+
+A visszafejtés menüpontban csak titkosított fájlok választhatók.
+A visszafejtés menüpontban kiválasztható:
+    - AES visszafejtés
+    - RSA visszafejtés
+
+Használat:
+    1. Válassz egy fájlt az encrypted mappából
+    2. A program visszaállítja az eredeti tartalmat a pool mappóba
+
+Fontos:
+    - Hibás vagy sérült fájl nem fejthető vissza
+#########################################################################
+5. FÁJLOK KEZELÉSE
+
+A "Fájlok" menüpontban listózhatók:
+    - eredeti dokumentumok (pool)
+    - titkosított dokumentumok (encrypted)
+#########################################################################
+6. PARANCSSOR (CLI) 
+
+A program támogat parancssoros vezérlést is.
+
+Példák:
+    encrypt -alg aes -file "test.txt"
+    decrypt -alg rsa -file "secret.txt.rsa"
+    list -content encrypted
+    help
+#########################################################################
+7. KULCSKEZELÉS 
+
+A program automatikusan kezeli a kulcsokat:
+    - AES kulcs automatikusan generálódik első induláskor
+    - RSA kulcspár szintén automatikusan létrejön
+    - A kulcsok a keys/ mappában kerülnek tárolásra
+
+Figyelem:
+    -A kulcs elvesztése esetén a korábban titkositott fájlok nem visszafejthetők.
+#########################################################################
+9. KILÉPÉS
+
+A CLI-ből az exit parancsal léphetünk vissza a menübe.
+A program a főmenü 6-os menüpontjával állítható le. 

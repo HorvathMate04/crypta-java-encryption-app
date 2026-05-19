@@ -1,0 +1,6 @@
+{
+  "application": "Crypta",
+  "version": "1.0",
+  "encryption": "AES",
+  "debug": true
+}

@@ -1,0 +1,2 @@
+# Crypta jegyzet
+- AES működik

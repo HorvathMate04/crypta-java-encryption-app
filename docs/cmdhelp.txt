@@ -1,0 +1,40 @@
+CRYPTA PARANCSSEGÉDLET
+======================
+
+ELÉRHETŐ PARANCSOK:
+
+1. encrypt
+   Használat:
+    encrypt -alg <aes|rsa> -file "<fájlnév>"
+   Leírás:
+    Egy fájl titkosítása a pool mappából, majd az encrypted mappába mentése.
+   Példa:
+    encrypt -alg aes -file "test.txt"
+
+2. decrypt
+   Használat:
+    decrypt -alg <aes|rsa> -file "<fájlnév>.aes|.rsa"
+   Leírás:
+    Titkosított fájl visszafejtése, és visszahelyezése a pool mappába.
+   Példa:
+    decrypt -alg aes -file "test.txt.aes"
+
+3. list
+   Használat:
+    list -content <pool|encrypted>
+   Leírás:
+    Fájlok listázása a kiválasztott mappából.
+   Példa:
+    list -content encrypted
+
+4. help
+   Használat:
+    help
+   Leírás:
+    Megjeleníti ezt a súgót.
+
+5. exit
+   Használat:
+    exit
+   Leírás:
+    Kilépés a programból.

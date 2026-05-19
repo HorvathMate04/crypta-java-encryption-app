@@ -1,0 +1,2 @@
+Ez egy egyszerű tesztfájl.
+A programnak ezt AES algoritmussal kell titkosítania.
